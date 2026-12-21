@@ -1,0 +1,12 @@
+[project]
+name = "support-handoff-agent"
+version = "0.1.0"
+description = "WhatsApp/voice-style customer support agent with rule-based human handoff. Runs offline, no API keys."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,9 @@
+[
+  {"id": "shipping-time", "question": "How long does delivery take?", "answer": "Orders are dispatched within 1 business day. Delivery usually takes 2-4 business days in major cities and 4-7 days elsewhere.", "tags": ["delivery", "shipping", "dispatch", "arrive", "days", "when"]},
+  {"id": "shipping-cost", "question": "How much is shipping?", "answer": "Shipping is a flat fee of 250, and free on orders over 5,000.", "tags": ["shipping", "delivery", "fee", "charge", "cost", "free"]},
+  {"id": "payment-methods", "question": "Which payment methods do you accept?", "answer": "We accept cash on delivery and mobile wallet transfers. Card payments are not available yet.", "tags": ["payment", "pay", "cod", "cash", "card", "wallet", "transfer"]},
+  {"id": "returns", "question": "What is your return policy?", "answer": "Unopened items can be returned within 7 days of delivery. Opened items can only be returned if they arrived damaged.", "tags": ["return", "refund", "exchange", "damaged", "policy"]},
+  {"id": "cancel-order", "question": "Can I cancel my order?", "answer": "You can cancel an order before it is dispatched. Send your order number and the phone number used at checkout and I will check its status.", "tags": ["cancel", "cancellation", "stop", "order"]},
+  {"id": "track-order", "question": "Where is my order?", "answer": "Send your order number and the phone number used at checkout and I will look up its status.", "tags": ["track", "tracking", "status", "where", "order"]},
+  {"id": "store-hours", "question": "When is support available?", "answer": "Human support is available Monday to Saturday, 10:00 to 19:00. Outside those hours, the bot answers and a person follows up on handoffs the next working day.", "tags": ["hours", "open", "support", "available", "timing"]}
+]

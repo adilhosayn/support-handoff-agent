@@ -1,0 +1,27 @@
+
+[+923001234567] Hi, how much is shipping?
+  bot -> Shipping is a flat fee of 250, and free on orders over 5,000.
+  outbound payload (not sent): {"messaging_product": "whatsapp", "recipient_type": "individual", "to": "923001234567", "type": "text", "text" ...
+
+[+923001234567] Do you take card payments?
+  bot -> We accept cash on delivery and mobile wallet transfers. Card payments are not available yet.
+  outbound payload (not sent): {"messaging_product": "whatsapp", "recipient_type": "individual", "to": "923001234567", "type": "text", "text" ...
+
+[+923001234567] Where is my order DS-1001? my number is 03001234567
+  bot -> Order DS-1001 is dispatched. Courier reference: TRK-55120.
+  outbound payload (not sent): {"messaging_product": "whatsapp", "recipient_type": "individual", "to": "923001234567", "type": "text", "text" ...
+
+[+923331112222] status of DS-1001 please, 03331112222
+  bot -> I couldn't find an order matching that order number and phone number. Please check both and send them again.
+  outbound payload (not sent): {"messaging_product": "whatsapp", "recipient_type": "individual", "to": "923331112222", "type": "text", "text" ...
+
+[+923009876543] my parcel smells like burnt plastic and I got a rash
+  bot -> I'm passing you to a member of our team now. They can see this chat, so you won't need to repeat yourself.
+  outbound payload (not sent): {"messaging_product": "whatsapp", "recipient_type": "individual", "to": "923009876543", "type": "text", "text" ...
+
+[+923009876543] hello?? anyone
+  (bot silent: conversation is with the human queue)
+
+=== human agent console ===
+ticket #1 [sensitive_topic] Reason: sensitive_topic. Channel: whatsapp. Customer turns: 1. Last message: "my parcel smells like burnt plastic and I got a rash"
+  claimed by sara, replied, handed back. open tickets now: 0
